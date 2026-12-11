@@ -1,0 +1,11 @@
+
+train.csv
+val.csv
+test.csv
+
+# результаты и временные файлы обучения
+answer.csv
+out_*/
+model_*/_
+.ipynb_checkpoints/
+__pycacache__/
